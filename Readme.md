@@ -1,4 +1,4 @@
-# 🎸 Guitar Outreach & Deliverability Automation (`pitch-bot`)
+# Guitar Outreach & Deliverability Automation (`pitch-bot`)
 
 A zero-cost, Python + SQLite cold-outreach and deliverability pipeline built to automate creator collaboration pitches to guitar brands and music retailers—complete with pacing, automated Day-7 follow-ups, IMAP reply & bounce detection, and live Gmail sender-health monitoring.
 
