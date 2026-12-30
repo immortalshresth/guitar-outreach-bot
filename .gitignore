@@ -1,0 +1,22 @@
+# Secrets (CRITICAL - never push)
+.env
+
+# Local database & logs
+outreach.db
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Optional: uncomment if you want to keep your curated brand email list private too
+# brands.csv
+.env
+outreach.db
+brands.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
