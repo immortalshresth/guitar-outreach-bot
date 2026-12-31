@@ -20,3 +20,7 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+brands_backup_*.csv
+rejected_emails.csv
+verified_new.csv
+.vscode/
